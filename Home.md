@@ -1,7 +1,12 @@
 Welcome to the tracecode-toolkit wiki!
 
-TraceCode Toolkit is the home of several tools for tracing the contents of a Deployment or Distribution codebase back to the corresponding code from the Development codebases and repositories. There are four TraceCode tools:
-* sTrace - Uses strace to track and report all files included in a package during a build. 
-* javaTrace - Trace Java .class files to corresponding .java source files.
-* jsTrace - Trace JavaScript files between two codebases.
-* elfTrace - Trace DWARF symbols from an ELF back to corresponding source files.
+TraceCode Toolkit contains tools for tracing the contents of a Deployed codebase back to the corresponding source code from the Development codebases and repositories. There are multiple tools available or in preparation:
+
+* build tracing with strace - Uses strace to track and report all files included in a package during a build. This is the tool in this repo https://github.com/nexB/tracecode-toolkit-strace 
+
+These other tools are a work in progress. Some core data collection tools live in https://github.com/nexB/scancode-plugins/tree/main/binary-analysis :
+
+ * Java class files - Trace Java .class files back to corresponding .java source files.
+ * jsmap tracing - Trace minified/webpacked JavaScript files back to their sources. 
+ * ELF symbols tracing - Trace DWARF symbols from an ELF back to corresponding source files.
+ * Windows PE tracing - Trace Windows PDB symbols from exe and DLLS back to their corresponding source files.
